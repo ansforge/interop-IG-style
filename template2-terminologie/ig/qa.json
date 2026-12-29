@@ -2,8 +2,8 @@
   "url" : "https://interop.esante.gouv.fr/ig/template",
   "package-id" : "ans.fr.template",
   "ig-ver" : "1.0.0",
-  "date" : "Tue, 29 Dec, 2026 15:38:24 +0000",
-  "dateISO8601" : "2026-12-29T15:38:24+00:00",
+  "date" : "Tue, 29 Dec, 2026 15:38:41 +0000",
+  "dateISO8601" : "2026-12-29T15:38:41+00:00",
   "version" : "6.0.0-snapshot1",
   "tool" : "6.0.0-snapshot1 (3)"
 }
